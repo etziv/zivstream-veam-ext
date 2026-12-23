@@ -1,15 +1,15 @@
 {
     "name": "Veam",
-    "generated": "2026-12-23T04:06:02.859457800Z",
+    "generated": "2026-12-23T04:17:51.621949800Z",
     "extensions": [
         {
             "id": "zivstream",
             "name": "ZivStream",
-            "version": 2,
+            "version": 3,
             "api": 1,
             "url": "zivstream.vext",
-            "sha256": "c58f713095cb47317af1d22050cbb259ad44ecfd444cac9e935570188cc609fc",
-            "size": 835945
+            "sha256": "9f76e60b4a0effc87387d724bb867626e31cb637d171aae64e53ae59ad8fafc5",
+            "size": 837541
         }
     ]
 }
